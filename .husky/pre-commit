@@ -1,0 +1,14 @@
+#!/bin/sh
+
+# Secrets guard — block commit if secrets.toml is staged
+if git diff --cached --name-only | grep -q "secrets.toml"; then
+  echo "BLOCKED: secrets.toml must never be committed"
+  exit 1
+fi
+
+# Rust
+cargo fmt --check
+cargo clippy --workspace -- -D warnings
+
+# Frontend
+cd frontend && pnpm run check

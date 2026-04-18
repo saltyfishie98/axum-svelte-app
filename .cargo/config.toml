@@ -1,0 +1,3 @@
+[alias]
+dist = "build --profile release-dist --features dist"
+run-dist = "run --profile release-dist --features dist"

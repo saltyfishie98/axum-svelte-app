@@ -1,0 +1,16 @@
+services:
+  db:
+    image: timescale/timescaledb:latest-pg16
+    container_name: app-db
+    ports:
+      - "5499:5432"
+    environment:
+      - POSTGRES_DB=app
+      - POSTGRES_USER=app
+      - POSTGRES_PASSWORD=<<changeme>>
+    command: ["-c", "shared_preload_libraries=timescaledb"]
+    volumes:
+      - app-data:/var/lib/postgresql/data
+
+volumes:
+  app-data:

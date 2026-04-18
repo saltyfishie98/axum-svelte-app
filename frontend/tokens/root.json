@@ -1,0 +1,267 @@
+{
+	"font-sans": {
+		"$value": ["IBM Plex Sans"],
+		"$type": "fontFamilies",
+		"$description": "Primary UI font"
+	},
+	"font-mono": {
+		"$value": ["IBM Plex Mono"],
+		"$type": "fontFamilies",
+		"$description": "Code, addresses, register values, device IDs"
+	},
+	"text-2xs": {
+		"$value": "10",
+		"$type": "fontSizes",
+		"$description": "Tiny — badge count, superscript"
+	},
+	"text-xs": {
+		"$value": "11",
+		"$type": "fontSizes",
+		"$description": "Micro label — field hint, timestamp"
+	},
+	"text-sm": {
+		"$value": "13",
+		"$type": "fontSizes",
+		"$description": "Small — table cell, tag, helper text"
+	},
+	"text-base": {
+		"$value": "15",
+		"$type": "fontSizes",
+		"$description": "Body — default UI text, input value"
+	},
+	"text-lg": {
+		"$value": "18",
+		"$type": "fontSizes",
+		"$description": "Subheading — card title, section label"
+	},
+	"text-xl": {
+		"$value": "24",
+		"$type": "fontSizes",
+		"$description": "Heading — page title, panel header"
+	},
+	"text-2xl": {
+		"$value": "32",
+		"$type": "fontSizes",
+		"$description": "Display — hero heading, KPI large"
+	},
+	"text-3xl": {
+		"$value": "40",
+		"$type": "fontSizes",
+		"$description": "Hero — landing, dashboard primary KPI"
+	},
+	"weight-regular": {
+		"$value": "400",
+		"$type": "fontWeights",
+		"$description": "Body text, descriptions"
+	},
+	"weight-medium": {
+		"$value": "500",
+		"$type": "fontWeights",
+		"$description": "Labels, tags, nav items"
+	},
+	"weight-semibold": {
+		"$value": "600",
+		"$type": "fontWeights",
+		"$description": "Headings, table headers, button text"
+	},
+	"weight-bold": {
+		"$value": "700",
+		"$type": "fontWeights",
+		"$description": "KPI values, emphasis"
+	},
+	"leading-tight": {
+		"$value": "1.2",
+		"$type": "lineHeights",
+		"$description": "Headings, display text"
+	},
+	"leading-normal": {
+		"$value": "1.5",
+		"$type": "lineHeights",
+		"$description": "Body text, descriptions"
+	},
+	"leading-relaxed": {
+		"$value": "1.6",
+		"$type": "lineHeights",
+		"$description": "Long-form, helper text"
+	},
+	"tracking-tight": {
+		"$value": "-0.02em",
+		"$type": "letterSpacing",
+		"$description": "Display/hero headings"
+	},
+	"tracking-normal": {
+		"$value": "0",
+		"$type": "letterSpacing",
+		"$description": "Body text"
+	},
+	"tracking-wide": {
+		"$value": "0.32px",
+		"$type": "letterSpacing",
+		"$description": "Labels, uppercase captions"
+	},
+	"space-1": {
+		"$value": "2",
+		"$type": "spacing",
+		"$description": "Hairline — icon-text micro gap"
+	},
+	"space-2": {
+		"$value": "4",
+		"$type": "spacing",
+		"$description": "Tight — inline tag padding, compact gap"
+	},
+	"space-3": {
+		"$value": "8",
+		"$type": "spacing",
+		"$description": "Base unit — input padding, list gap"
+	},
+	"space-4": {
+		"$value": "12",
+		"$type": "spacing",
+		"$description": "Comfortable — button padding, checkbox gap"
+	},
+	"space-5": {
+		"$value": "16",
+		"$type": "spacing",
+		"$description": "Standard — card padding, section gap"
+	},
+	"space-6": {
+		"$value": "24",
+		"$type": "spacing",
+		"$description": "Generous — panel padding, form group gap"
+	},
+	"space-7": {
+		"$value": "32",
+		"$type": "spacing",
+		"$description": "Section — between content sections"
+	},
+	"space-8": {
+		"$value": "48",
+		"$type": "spacing",
+		"$description": "Region — major layout gaps, page margin"
+	},
+	"space-9": {
+		"$value": "64",
+		"$type": "spacing",
+		"$description": "Page — hero padding, large section gap"
+	},
+	"radius-none": {
+		"$value": "0",
+		"$type": "borderRadius",
+		"$description": "Sharp — buttons, inputs (Carbon industrial)"
+	},
+	"radius-sm": {
+		"$value": "3",
+		"$type": "borderRadius",
+		"$description": "Subtle — tags, badges, chips"
+	},
+	"radius-md": {
+		"$value": "6",
+		"$type": "borderRadius",
+		"$description": "Card — panels, modals, dropdowns"
+	},
+	"radius-lg": {
+		"$value": "10",
+		"$type": "borderRadius",
+		"$description": "Soft — toast, notification banners"
+	},
+	"radius-full": {
+		"$value": "9999",
+		"$type": "borderRadius",
+		"$description": "Pill — toggle thumb, avatar, status dot"
+	},
+	"border-width-thin": {
+		"$value": "1",
+		"$type": "borderWidth",
+		"$description": "Default border — inputs, cards, dividers"
+	},
+	"border-width-thick": {
+		"$value": "2",
+		"$type": "borderWidth",
+		"$description": "Focus ring, active tab indicator, section divider"
+	},
+	"border-width-heavy": {
+		"$value": "3",
+		"$type": "borderWidth",
+		"$description": "Notification left-border accent"
+	},
+	"size-input-sm": {
+		"$value": "32",
+		"$type": "sizing",
+		"$description": "Small input/button height"
+	},
+	"size-input-md": {
+		"$value": "40",
+		"$type": "sizing",
+		"$description": "Default input/button height"
+	},
+	"size-input-lg": {
+		"$value": "48",
+		"$type": "sizing",
+		"$description": "Large input/button height"
+	},
+	"size-input-xl": {
+		"$value": "64",
+		"$type": "sizing",
+		"$description": "Extra large — expressive button"
+	},
+	"size-nav-width": {
+		"$value": "240",
+		"$type": "sizing",
+		"$description": "Sidebar nav expanded width"
+	},
+	"size-nav-collapsed": {
+		"$value": "56",
+		"$type": "sizing",
+		"$description": "Sidebar nav collapsed width"
+	},
+	"size-header-height": {
+		"$value": "48",
+		"$type": "sizing",
+		"$description": "Top header bar height"
+	},
+	"shadow-sm": {
+		"$value": "0 1px 2px rgba(4,14,26,0.08)",
+		"$type": "boxShadow",
+		"$description": "Subtle lift — card, dropdown"
+	},
+	"shadow-md": {
+		"$value": "0 4px 8px rgba(4,14,26,0.12)",
+		"$type": "boxShadow",
+		"$description": "Elevated — modal, popover"
+	},
+	"shadow-lg": {
+		"$value": "0 8px 24px rgba(4,14,26,0.16)",
+		"$type": "boxShadow",
+		"$description": "Floating — tooltip, context menu"
+	},
+	"duration-fast": {
+		"$value": "100ms",
+		"$type": "duration",
+		"$description": "Micro — checkbox, toggle state"
+	},
+	"duration-normal": {
+		"$value": "150ms",
+		"$type": "duration",
+		"$description": "Standard — hover, focus transitions"
+	},
+	"duration-slow": {
+		"$value": "250ms",
+		"$type": "duration",
+		"$description": "Deliberate — dropdown open, panel slide"
+	},
+	"easing-default": {
+		"$value": "cubic-bezier(0.2, 0, 0.38, 0.9)",
+		"$type": "cubicBezier",
+		"$description": "Carbon productive easing"
+	},
+	"easing-entrance": {
+		"$value": "cubic-bezier(0, 0, 0.38, 0.9)",
+		"$type": "cubicBezier",
+		"$description": "Element entering — fade in, slide in"
+	},
+	"easing-exit": {
+		"$value": "cubic-bezier(0.2, 0, 1, 0.9)",
+		"$type": "cubicBezier",
+		"$description": "Element exiting — fade out, slide out"
+	}
+}

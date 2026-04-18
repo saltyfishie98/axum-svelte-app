@@ -1,0 +1,197 @@
+{
+	"blue-50": {
+		"$value": "#F5F9FC",
+		"$type": "color",
+		"$description": "Near white — nav text active, inverse text"
+	},
+	"blue-100": {
+		"$value": "#0F2A42",
+		"$type": "color",
+		"$description": "Dark blue tint — tag bg, info fill (dark-adapted from #D1E8FB)"
+	},
+	"blue-200": {
+		"$value": "#1A3A5C",
+		"$type": "color",
+		"$description": "Mid-dark blue — focus ring inset (dark-adapted)"
+	},
+	"blue-400": {
+		"$value": "#97CBF5",
+		"$type": "color",
+		"$description": "Sky blue — interactive hover, nav text"
+	},
+	"blue-500": {
+		"$value": "#5BA3D9",
+		"$type": "color",
+		"$description": "Primary blue — bumped brightness for dark bg contrast"
+	},
+	"blue-600": {
+		"$value": "#7CBAE6",
+		"$type": "color",
+		"$description": "Bright blue — interactive pressed, tag text (dark-inverted)"
+	},
+	"blue-700": {
+		"$value": "#071422",
+		"$type": "color",
+		"$description": "Nav sidebar hover"
+	},
+	"blue-800": {
+		"$value": "#040B14",
+		"$type": "color",
+		"$description": "Nav sidebar bg — near-black"
+	},
+	"blue-900": {
+		"$value": "#0A1828",
+		"$type": "color",
+		"$description": "Darkest blue — alarm low bg"
+	},
+	"blue-muted": {
+		"$value": "#9CB0C9",
+		"$type": "color",
+		"$description": "Muted blue — nav text muted, steel accent"
+	},
+	"blue-nav-border": {
+		"$value": "#0E2340",
+		"$type": "color",
+		"$description": "Nav sidebar border — subtle on dark nav"
+	},
+	"blue-nav-overlay": {
+		"$value": "#0A1A2E",
+		"$type": "color",
+		"$description": "Nav selected surface"
+	},
+	"green-400": {
+		"$value": "#4ADE80",
+		"$type": "color",
+		"$description": "Status running, trend line-2"
+	},
+	"green-500": {
+		"$value": "#22C55E",
+		"$type": "color",
+		"$description": "Success default"
+	},
+	"green-600": {
+		"$value": "#4ADE80",
+		"$type": "color",
+		"$description": "Success text — bright for dark bg (dark-inverted from #16A34A)"
+	},
+	"green-900": {
+		"$value": "#0B1F14",
+		"$type": "color",
+		"$description": "Success bg tint"
+	},
+	"amber-400": {
+		"$value": "#FBBF24",
+		"$type": "color",
+		"$description": "Warning default, alarm high, trend line-3"
+	},
+	"amber-500": {
+		"$value": "#F59E0B",
+		"$type": "color",
+		"$description": "Warning mid"
+	},
+	"amber-600": {
+		"$value": "#FBBF24",
+		"$type": "color",
+		"$description": "Warning text — bright for dark bg (dark-inverted from #D97706)"
+	},
+	"amber-900": {
+		"$value": "#1C1608",
+		"$type": "color",
+		"$description": "Warning bg tint"
+	},
+	"red-400": {
+		"$value": "#F87171",
+		"$type": "color",
+		"$description": "Danger default, alarm critical, fault"
+	},
+	"red-500": {
+		"$value": "#EF4444",
+		"$type": "color",
+		"$description": "Danger mid"
+	},
+	"red-600": {
+		"$value": "#F87171",
+		"$type": "color",
+		"$description": "Danger text — bright for dark bg (dark-inverted from #DC2626)"
+	},
+	"red-900": {
+		"$value": "#1F0E0E",
+		"$type": "color",
+		"$description": "Danger bg tint"
+	},
+	"cyan-400": {
+		"$value": "#7AB8E8",
+		"$type": "color",
+		"$description": "Trend line-1 — softer than primary"
+	},
+	"cyan-500": {
+		"$value": "#5BA3D9",
+		"$type": "color",
+		"$description": "Cyan mid — matches blue-500"
+	},
+	"gray-50": {
+		"$value": "#F0F2F5",
+		"$type": "color",
+		"$description": "Text lightest — headings on dark"
+	},
+	"gray-100": {
+		"$value": "#E0E4EA",
+		"$type": "color",
+		"$description": "Text primary"
+	},
+	"gray-200": {
+		"$value": "#C1C6CE",
+		"$type": "color",
+		"$description": "Text secondary alt"
+	},
+	"gray-300": {
+		"$value": "#9AA2B0",
+		"$type": "color",
+		"$description": "Text tertiary"
+	},
+	"gray-400": {
+		"$value": "#8891A0",
+		"$type": "color",
+		"$description": "Text secondary — labels (bumped for dark bg readability)"
+	},
+	"gray-500": {
+		"$value": "#6B7385",
+		"$type": "color",
+		"$description": "Text muted — placeholder, hint (bumped from #545B66)"
+	},
+	"gray-600": {
+		"$value": "#3D4555",
+		"$type": "color",
+		"$description": "Subtle divider on dark surfaces"
+	},
+	"gray-700": {
+		"$value": "#314A60",
+		"$type": "color",
+		"$description": "Surface border — desaturated blue-gray"
+	},
+	"gray-750": {
+		"$value": "#273D52",
+		"$type": "color",
+		"$description": "Surface overlay — selected state"
+	},
+	"gray-800": {
+		"$value": "#203446",
+		"$type": "color",
+		"$description": "Surface raised — card hover, elevated element"
+	},
+	"gray-850": {
+		"$value": "#1A2C3E",
+		"$type": "color",
+		"$description": "Surface step — alternating table row, subtle inset"
+	},
+	"gray-900": {
+		"$value": "#152535",
+		"$type": "color",
+		"$description": "Surface panel — card, modal, table bg"
+	},
+	"gray-950": {
+		"$value": "#111D2B",
+		"$type": "color",
+		"$description": "Surface base — page background"
+	}
+}

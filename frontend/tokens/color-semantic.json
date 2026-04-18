@@ -1,0 +1,340 @@
+{
+	"surface": {
+		"base": {
+			"$value": "{gray-950}",
+			"$type": "color",
+			"$description": "Page background"
+		},
+		"panel": {
+			"$value": "{gray-900}",
+			"$type": "color",
+			"$description": "Card, panel, modal background"
+		},
+		"step": {
+			"$value": "{gray-850}",
+			"$type": "color",
+			"$description": "Alternating table row, subtle inset"
+		},
+		"raised": {
+			"$value": "{gray-800}",
+			"$type": "color",
+			"$description": "Elevated card, hover surface"
+		},
+		"overlay": {
+			"$value": "{gray-750}",
+			"$type": "color",
+			"$description": "Selected/active overlay, dropdown highlight"
+		},
+		"border": {
+			"$value": "{gray-700}",
+			"$type": "color",
+			"$description": "Borders, dividers, separator lines"
+		}
+	},
+	"text": {
+		"primary": {
+			"$value": "{gray-100}",
+			"$type": "color",
+			"$description": "Primary text — body, headings"
+		},
+		"secondary": {
+			"$value": "{gray-400}",
+			"$type": "color",
+			"$description": "Secondary text — labels, captions"
+		},
+		"muted": {
+			"$value": "{gray-500}",
+			"$type": "color",
+			"$description": "Placeholder, hint, helper text"
+		},
+		"inverse": {
+			"$value": "{gray-950}",
+			"$type": "color",
+			"$description": "Text on inverse/dark backgrounds"
+		}
+	},
+	"interactive": {
+		"primary": {
+			"$value": "{blue-500}",
+			"$type": "color",
+			"$description": "Primary action — buttons, links, toggles"
+		},
+		"hover": {
+			"$value": "{blue-400}",
+			"$type": "color",
+			"$description": "Hover state"
+		},
+		"active": {
+			"$value": "{blue-600}",
+			"$type": "color",
+			"$description": "Active/pressed state"
+		},
+		"focus": {
+			"$value": "{blue-500}",
+			"$type": "color",
+			"$description": "Focus ring outer"
+		},
+		"focus-inset": {
+			"$value": "{blue-200}",
+			"$type": "color",
+			"$description": "Focus ring inner / inset glow"
+		}
+	},
+	"status": {
+		"running": {
+			"$value": "{green-400}",
+			"$type": "color",
+			"$description": "Device running, process OK"
+		},
+		"running-bg": {
+			"$value": "{green-900}",
+			"$type": "color",
+			"$description": "Running status background tint"
+		},
+		"running-text": {
+			"$value": "{green-600}",
+			"$type": "color",
+			"$description": "Running inline text"
+		},
+		"stopped": {
+			"$value": "{gray-400}",
+			"$type": "color",
+			"$description": "Device stopped, idle"
+		},
+		"fault": {
+			"$value": "{red-400}",
+			"$type": "color",
+			"$description": "Device fault, connection error"
+		},
+		"fault-bg": {
+			"$value": "{red-900}",
+			"$type": "color",
+			"$description": "Fault status background tint"
+		},
+		"maintenance": {
+			"$value": "{amber-400}",
+			"$type": "color",
+			"$description": "Under maintenance, pending"
+		},
+		"maintenance-bg": {
+			"$value": "{amber-900}",
+			"$type": "color",
+			"$description": "Maintenance status background tint"
+		}
+	},
+	"alarm": {
+		"low": {
+			"$value": "{blue-400}",
+			"$type": "color",
+			"$description": "Low priority alarm"
+		},
+		"low-bg": {
+			"$value": "{blue-900}",
+			"$type": "color",
+			"$description": "Low alarm background tint"
+		},
+		"high": {
+			"$value": "{amber-400}",
+			"$type": "color",
+			"$description": "High priority alarm"
+		},
+		"high-bg": {
+			"$value": "{amber-900}",
+			"$type": "color",
+			"$description": "High alarm background tint"
+		},
+		"critical": {
+			"$value": "{red-400}",
+			"$type": "color",
+			"$description": "Critical alarm"
+		},
+		"critical-bg": {
+			"$value": "{red-900}",
+			"$type": "color",
+			"$description": "Critical alarm background tint"
+		}
+	},
+	"trend": {
+		"line-1": {
+			"$value": "{cyan-400}",
+			"$type": "color",
+			"$description": "Primary trend line — process variable"
+		},
+		"line-2": {
+			"$value": "{green-400}",
+			"$type": "color",
+			"$description": "Secondary trend line"
+		},
+		"line-3": {
+			"$value": "{amber-400}",
+			"$type": "color",
+			"$description": "Tertiary trend line"
+		},
+		"line-4": {
+			"$value": "{red-400}",
+			"$type": "color",
+			"$description": "Quaternary trend line"
+		},
+		"setpoint": {
+			"$value": "{gray-400}",
+			"$type": "color",
+			"$description": "Setpoint / target reference line"
+		},
+		"grid": {
+			"$value": "{gray-700}",
+			"$type": "color",
+			"$description": "Chart gridlines"
+		}
+	},
+	"nav": {
+		"bg": {
+			"$value": "{blue-800}",
+			"$type": "color",
+			"$description": "Sidebar background — fixed deep navy both themes"
+		},
+		"surface": {
+			"$value": "{blue-700}",
+			"$type": "color",
+			"$description": "Sidebar hover surface"
+		},
+		"overlay": {
+			"$value": "{blue-nav-overlay}",
+			"$type": "color",
+			"$description": "Sidebar active/selected — decoupled from blue-600 for dark theme"
+		},
+		"border": {
+			"$value": "{blue-nav-border}",
+			"$type": "color",
+			"$description": "Sidebar borders and dividers"
+		},
+		"text": {
+			"$value": "{blue-400}",
+			"$type": "color",
+			"$description": "Sidebar default text"
+		},
+		"text-active": {
+			"$value": "{blue-50}",
+			"$type": "color",
+			"$description": "Sidebar active/hover text — near white"
+		},
+		"text-muted": {
+			"$value": "{blue-muted}",
+			"$type": "color",
+			"$description": "Sidebar muted text — username, hints"
+		},
+		"accent": {
+			"$value": "{blue-400}",
+			"$type": "color",
+			"$description": "Active page indicator border"
+		},
+		"danger-bg": {
+			"$value": "{red-900}",
+			"$type": "color",
+			"$description": "Destructive nav action hover bg"
+		},
+		"danger-border": {
+			"$value": "{red-400}",
+			"$type": "color",
+			"$description": "Destructive nav action hover border"
+		},
+		"danger-text": {
+			"$value": "{red-400}",
+			"$type": "color",
+			"$description": "Destructive nav action text"
+		}
+	},
+	"tag": {
+		"blue-bg": {
+			"$value": "{blue-100}",
+			"$type": "color",
+			"$description": "Informational tag background"
+		},
+		"blue-text": {
+			"$value": "{blue-600}",
+			"$type": "color",
+			"$description": "Informational tag text"
+		},
+		"green-bg": {
+			"$value": "{green-900}",
+			"$type": "color",
+			"$description": "Success/pass tag background"
+		},
+		"green-text": {
+			"$value": "{green-600}",
+			"$type": "color",
+			"$description": "Success/pass tag text"
+		},
+		"red-bg": {
+			"$value": "{red-900}",
+			"$type": "color",
+			"$description": "Error/fault tag background"
+		},
+		"red-text": {
+			"$value": "{red-600}",
+			"$type": "color",
+			"$description": "Error/fault tag text"
+		},
+		"amber-bg": {
+			"$value": "{amber-900}",
+			"$type": "color",
+			"$description": "Warning tag background"
+		},
+		"amber-text": {
+			"$value": "{amber-600}",
+			"$type": "color",
+			"$description": "Warning tag text"
+		},
+		"neutral-bg": {
+			"$value": "{gray-800}",
+			"$type": "color",
+			"$description": "Neutral/idle tag background"
+		},
+		"neutral-text": {
+			"$value": "{gray-400}",
+			"$type": "color",
+			"$description": "Neutral/idle tag text"
+		}
+	},
+	"notification": {
+		"info-border": {
+			"$value": "{blue-500}",
+			"$type": "color",
+			"$description": "Info notification left-border accent"
+		},
+		"info-bg": {
+			"$value": "{blue-900}",
+			"$type": "color",
+			"$description": "Info notification background"
+		},
+		"success-border": {
+			"$value": "{green-500}",
+			"$type": "color",
+			"$description": "Success notification left-border accent"
+		},
+		"success-bg": {
+			"$value": "{green-900}",
+			"$type": "color",
+			"$description": "Success notification background"
+		},
+		"warning-border": {
+			"$value": "{amber-500}",
+			"$type": "color",
+			"$description": "Warning notification left-border accent"
+		},
+		"warning-bg": {
+			"$value": "{amber-900}",
+			"$type": "color",
+			"$description": "Warning notification background"
+		},
+		"error-border": {
+			"$value": "{red-500}",
+			"$type": "color",
+			"$description": "Error notification left-border accent"
+		},
+		"error-bg": {
+			"$value": "{red-900}",
+			"$type": "color",
+			"$description": "Error notification background"
+		}
+	}
+}

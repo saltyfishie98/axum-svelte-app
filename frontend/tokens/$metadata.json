@@ -1,0 +1,16 @@
+{
+  "tokenSetOrder": [
+    "root",
+    "color-semantic",
+    "color-light",
+    "color-dark"
+  ],
+  "activeThemes": [
+    "/Light"
+  ],
+  "activeSets": [
+    "root",
+    "color-semantic",
+    "color-light"
+  ]
+}

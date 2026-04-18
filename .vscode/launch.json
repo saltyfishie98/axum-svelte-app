@@ -1,0 +1,68 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "compounds": [
+    {
+      "name": "Debug Full Stack",
+      "configurations": [
+        "Debug executable 'app'",
+        "Dev Server",
+        "Attach Chrome",
+        // "Debug frontend"
+      ]
+    },
+    {
+      "name": "Debug Svelte (Vite)",
+      "configurations": [
+        "Dev Server",
+        "Attach Chrome"
+      ],
+      "stopAll": true
+    }
+  ],
+  "configurations": [
+    {
+      "name": "Dev Server",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/frontend",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": [
+        "dev"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Attach Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/frontend",
+      "sourceMapPathOverrides": {
+        "/@fs/*": "${workspaceFolder}/frontend/*"
+      }
+    },
+    {
+      "name": "Debug frontend",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173", // specify your consistent port
+      "webRoot": "${workspaceFolder}/frontend"
+    },
+    {
+      "name": "Debug executable 'app'",
+      "type": "lldb",
+      "request": "launch",
+      "cargo": {
+        "args": [
+          "run",
+          "--bin=app",
+          "--package=app"
+        ]
+      },
+      "args": []
+    }
+  ]
+}

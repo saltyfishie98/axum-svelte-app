@@ -1,0 +1,197 @@
+{
+	"blue-50": {
+		"$value": "#F5F9FC",
+		"$type": "color",
+		"$description": "Lightest blue tint — surface base"
+	},
+	"blue-100": {
+		"$value": "#D1E8FB",
+		"$type": "color",
+		"$description": "Light blue — surface step"
+	},
+	"blue-200": {
+		"$value": "#B4D9F7",
+		"$type": "color",
+		"$description": "Mid-light blue — focus ring inner"
+	},
+	"blue-400": {
+		"$value": "#97CBF5",
+		"$type": "color",
+		"$description": "Sky blue — decorative, tag bg"
+	},
+	"blue-500": {
+		"$value": "#4590CD",
+		"$type": "color",
+		"$description": "Primary blue — interactive default"
+	},
+	"blue-600": {
+		"$value": "#033965",
+		"$type": "color",
+		"$description": "Deep blue — interactive pressed"
+	},
+	"blue-700": {
+		"$value": "#062741",
+		"$type": "color",
+		"$description": "Deep navy — nav sidebar surface"
+	},
+	"blue-800": {
+		"$value": "#040E1A",
+		"$type": "color",
+		"$description": "Near-black navy — nav bg"
+	},
+	"blue-900": {
+		"$value": "#EDF2F8",
+		"$type": "color",
+		"$description": "Tinted white — alarm.low bg"
+	},
+	"blue-muted": {
+		"$value": "#9CB0C9",
+		"$type": "color",
+		"$description": "Muted blue — nav text muted, subtle borders"
+	},
+	"blue-nav-border": {
+		"$value": "#0E4F8A",
+		"$type": "color",
+		"$description": "Nav sidebar border"
+	},
+	"green-400": {
+		"$value": "#86EFAC",
+		"$type": "color",
+		"$description": "Status running — lighter for light bg"
+	},
+	"green-500": {
+		"$value": "#22C55E",
+		"$type": "color",
+		"$description": "Success default"
+	},
+	"green-600": {
+		"$value": "#16A34A",
+		"$type": "color",
+		"$description": "Success pressed, inline text"
+	},
+	"green-900": {
+		"$value": "#F0FDF4",
+		"$type": "color",
+		"$description": "Success bg tint"
+	},
+	"amber-400": {
+		"$value": "#FCD34D",
+		"$type": "color",
+		"$description": "Warning default — lighter for light bg"
+	},
+	"amber-500": {
+		"$value": "#F59E0B",
+		"$type": "color",
+		"$description": "Warning mid"
+	},
+	"amber-600": {
+		"$value": "#D97706",
+		"$type": "color",
+		"$description": "Warning pressed, inline text"
+	},
+	"amber-900": {
+		"$value": "#FFFBEB",
+		"$type": "color",
+		"$description": "Warning bg tint"
+	},
+	"red-400": {
+		"$value": "#FCA5A5",
+		"$type": "color",
+		"$description": "Danger default — lighter for light bg"
+	},
+	"red-500": {
+		"$value": "#EF4444",
+		"$type": "color",
+		"$description": "Danger mid"
+	},
+	"red-600": {
+		"$value": "#DC2626",
+		"$type": "color",
+		"$description": "Danger pressed, inline text"
+	},
+	"red-900": {
+		"$value": "#FEF2F2",
+		"$type": "color",
+		"$description": "Danger bg tint"
+	},
+	"cyan-400": {
+		"$value": "#4590CD",
+		"$type": "color",
+		"$description": "Trend line-1 — primary blue"
+	},
+	"cyan-500": {
+		"$value": "#033965",
+		"$type": "color",
+		"$description": "Cyan deep — darker for light bg contrast"
+	},
+	"gray-50": {
+		"$value": "#0E1015",
+		"$type": "color",
+		"$description": "Text darkest — headings on light"
+	},
+	"gray-100": {
+		"$value": "#171A20",
+		"$type": "color",
+		"$description": "Text primary"
+	},
+	"gray-200": {
+		"$value": "#232830",
+		"$type": "color",
+		"$description": "Text secondary alt"
+	},
+	"gray-300": {
+		"$value": "#353B47",
+		"$type": "color",
+		"$description": "Text tertiary"
+	},
+	"gray-400": {
+		"$value": "#4B5261",
+		"$type": "color",
+		"$description": "Text secondary — labels"
+	},
+	"gray-500": {
+		"$value": "#6B7280",
+		"$type": "color",
+		"$description": "Text muted — placeholder, hint"
+	},
+	"gray-600": {
+		"$value": "#8D94A0",
+		"$type": "color",
+		"$description": "Subtle divider on light surfaces"
+	},
+	"gray-700": {
+		"$value": "#7BA8C4",
+		"$type": "color",
+		"$description": "Surface border — blue-tinted"
+	},
+	"gray-750": {
+		"$value": "#9CB0C9",
+		"$type": "color",
+		"$description": "Surface overlay — selected state"
+	},
+	"gray-800": {
+		"$value": "#C4DDEF",
+		"$type": "color",
+		"$description": "Surface raised — card bg"
+	},
+	"gray-850": {
+		"$value": "#D1E8FB",
+		"$type": "color",
+		"$description": "Surface step — alternating row"
+	},
+	"gray-900": {
+		"$value": "#EDF2F8",
+		"$type": "color",
+		"$description": "Surface panel — side panel, modal"
+	},
+	"gray-950": {
+		"$value": "#F5F9FC",
+		"$type": "color",
+		"$description": "Surface base — page background"
+	},
+	"blue-nav-overlay": {
+		"$value": "#033965",
+		"$type": "color",
+		"$description": "Nav selected surface — matches blue-600 in light"
+	}
+}

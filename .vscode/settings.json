@@ -1,0 +1,4 @@
+{
+  "commentAnchors.workspace.excludeFiles": "**/{node_modules,.git,.idea,target,out,build,bin,obj,dist,vendor,.svelte-kit}/**/*",
+  "autoHide.autoHideLeftSideBar": false
+}
