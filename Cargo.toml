@@ -42,8 +42,7 @@ sqlx = { version = "0.8.6", features = [
 
 
 base = { package = "embed-web-base", path = "crates/embed-web-base" }
-# my-error = { git = "https://github.com/saltyfishie98/my-error-rs.git" }
-my-error = { path = "../my-error" }
+my-error = { git = "https://github.com/saltyfishie98/my-error-rs.git" }
 
 [profile.release-dist]
 inherits = "release"
